@@ -180,5 +180,3 @@ public class JobPositionsController : ControllerBase
         return new MySqlConnection(connectionString);
     }
 }
-
-
